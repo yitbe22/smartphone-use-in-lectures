@@ -44,12 +44,12 @@ This study is a **quantitative descriptive survey** that answers two questions:
 | Population | Undergraduate IS students, AAU |
 | Sample | About 100 students from different year levels |
 | Instrument | Closed-ended questionnaire: 5-point frequency scale (Never → Always) and a tick-list of purposes |
-| Collection | Online, via Google Forms |
+| Collection | Online, via [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSdRtI4mS1YurvC8pSBzc0Y4kMUAhhfP1D1eYUxYIT0Sfbn0aQ/viewform) |
 | Analysis | Descriptive statistics (frequencies, percentages), tables and charts in Microsoft Excel |
 
 ## Software and datasets
 
-- **Google Forms**: questionnaire delivery
+- **Google Forms**: questionnaire delivery ([survey link](https://docs.google.com/forms/d/e/1FAIpQLSdRtI4mS1YurvC8pSBzc0Y4kMUAhhfP1D1eYUxYIT0Sfbn0aQ/viewform))
 - **Microsoft Excel**: data cleaning, descriptive statistics, charts
 - **Microsoft Word**: report writing (exported to PDF)
 - **Git / GitHub**: version control and collaboration
